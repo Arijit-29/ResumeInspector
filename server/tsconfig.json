@@ -3,6 +3,7 @@
     /* Project Structure */
     "rootDir": ".",
     "outDir": "./dist",
+    "ignoreDeprecations": "6.0",
 
     /* Environment */
     "target": "ES2020",
